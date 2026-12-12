@@ -3,6 +3,9 @@ module.exports = {
   generateRobotsTxt: true,
   generateIndexSitemap: false,
   robotsTxtOptions: {
-    policies: [{ userAgent: '*', allow: '/' }],
+    policies: [
+      { userAgent: '*', allow: '/' },
+      { userAgent: 'Google-adstxt', disallow: '' },
+    ],
   },
 };
